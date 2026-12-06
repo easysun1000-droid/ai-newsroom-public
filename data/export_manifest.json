@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "manifest_type": "ai-newsroom-public-snapshot",
+  "generated_at": "2026-12-06T07:17:45.171620Z",
+  "snapshot_id": "bc175591bd896f71765bc654273e29e13f67cdfbaa138b0e08a2fa4a950c054c",
+  "counts": {
+    "public_news": 10,
+    "public_level_records": 10,
+    "public_level_contents": 60
+  },
+  "files": {
+    "news.json": {
+      "sha256": "bd1e81fcc3e91d3a7a4735e0354210a9f9b2b8b0303bf101f593a2e52b46e4ad",
+      "bytes": 25848
+    },
+    "level_explanations.json": {
+      "sha256": "8923067db4c02f2153d5a5c1549235812a567eac4d04dcfd6e54a19e796c7efe",
+      "bytes": 94102
+    }
+  }
+}

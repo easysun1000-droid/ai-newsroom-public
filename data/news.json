@@ -1,0 +1,452 @@
+[
+  {
+    "id": "rss-995a224eb3",
+    "title": "Towards Best Practices for Evaluating SI-Driven Uplift",
+    "title_ko": "NIST, 초지능 활용 효과 평가 모범 사례 초안 의견 수렴",
+    "source": "NIST AI",
+    "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
+    "date": "2026-11-24T12:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI Ethics"
+    ],
+    "summary_ko": [
+      "NIST 산하 CAISSI는 초지능 시스템이 사람과 조직의 성과에 미치는 영향을 평가하기 위한 NIST SP 2400-801 초안을 공개하고 2027년 2월 22일까지 의견을 받는다.",
+      "이 초안은 직장 생산성이나 사이버보안 전문가가 소프트웨어 취약점을 패치하는 능력처럼 실제 환경에서 나타나는 변화를 측정하는 방법을 다룬다.",
+      "NIST는 인간 행동과 복잡한 상황을 자동화 벤치마크만으로 충분히 반영하기 어렵다고 보고, 평가 목표·가설·조건 정의, 연구 설계·실행, 결과 문서화·분석·보고의 세 부분으로 실무 방안을 구성했다."
+    ],
+    "keywords": [
+      "초지능 활용 효과 평가",
+      "NIST SP 2400-801",
+      "실환경 평가"
+    ],
+    "concepts": [
+      {
+        "name": "초지능 활용 효과",
+        "description": "초지능 시스템을 도입했을 때 사람이나 조직의 생산성·업무 성과가 어떻게 달라지는지 측정하는 개념"
+      },
+      {
+        "name": "자동화 벤치마크",
+        "description": "정해진 문제와 지표를 사용해 시스템 성능을 자동으로 비교하는 평가 방법으로, 복잡한 실제 상황을 모두 반영하지 못할 수 있다."
+      },
+      {
+        "name": "평가 설계",
+        "description": "평가 목표와 가설, 측정 조건을 정하고 연구를 실행한 뒤 결과를 분석·보고하는 전체 계획"
+      }
+    ],
+    "whyImportant": "초지능 도입 여부를 실제 성과에 근거해 판단하고 평가 결과의 타당성·투명성·재현성을 높이는 방법을 이해하는 데 중요한 자료다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "NIST_public_information_per_item_review",
+    "rights_basis_url": "https://www.nist.gov/copyrights-disclaimers",
+    "attribution": "Source: National Institute of Standards and Technology (NIST), 'Towards Best Practices for Evaluating SI-Driven Uplift,' 2026-11-24.",
+    "reconstruction_notice": "NIST 원문을 그대로 번역·복제한 것이 아니라 교육 목적으로 한국어 요약·해설로 재구성했음을 표시한다."
+  },
+  {
+    "id": "rss-3abc88860c",
+    "title": "인공지능 시대 연구개발 경쟁력의 핵심, ‘국가연구데이터’ 생태계 기반 마련",
+    "title_ko": "인공지능 시대 연구개발 경쟁력 강화, 국가연구데이터 생태계 구축",
+    "source": "과학기술정보통신부 보도자료",
+    "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188016&sCode=user",
+    "date": "2026-11-27T00:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI 일반"
+    ],
+    "summary_ko": [
+      "제15회 과학기술관계장관회의는 국가연구데이터 정책 기본방향을 심의·의결했다.",
+      "정부는 2027년 6월 연구데이터법 시행을 앞두고 데이터관리계획 수립을 의무화하고 데이터 통합 이음터를 구축할 계획이다.",
+      "이 정책은 연구데이터를 생산부터 활용까지 전 주기로 관리하는 체계를 마련하는 데 초점을 둔다."
+    ],
+    "keywords": [
+      "국가연구데이터",
+      "연구데이터법",
+      "인공지능"
+    ],
+    "concepts": [
+      {
+        "name": "국가연구데이터",
+        "description": "국가 연구개발 과정에서 생산되고 활용되는 데이터입니다."
+      },
+      {
+        "name": "데이터관리계획",
+        "description": "연구데이터를 어떻게 만들고 관리하며 활용할지 정하는 계획입니다."
+      },
+      {
+        "name": "데이터 통합 이음터",
+        "description": "여러 연구데이터를 연결해 관리하고 활용하도록 돕는 기반입니다."
+      }
+    ],
+    "whyImportant": "인공지능 연구에 필요한 데이터를 체계적으로 관리하고 활용할 국가 기반을 마련한다는 점에서 중요합니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "KOGL_0_1_or_AI_per_item_review",
+    "rights_basis_url": "https://www.msit.go.kr/contents/cont.do?mId=161&mPid=147&sCode=user",
+    "attribution": "출처: 과학기술정보통신부, ‘인공지능 시대 연구개발 경쟁력의 핵심, 국가연구데이터 생태계 기반 마련’, 2026-11-27.",
+    "reconstruction_notice": "과학기술정보통신부 원문을 그대로 복제한 것이 아니라 교육 목적으로 한국어 요약·해설로 재구성했음을 표시한다."
+  },
+  {
+    "id": "rss-2741837ac6",
+    "title": "인공지능 시대, 우리 사회가 마주한 쟁점을 논하는｢인공지능 사회정책포럼｣ 공개 발표회 개최",
+    "title_ko": "인공지능 사회정책포럼, 논의 결과를 국민과 공유",
+    "source": "과학기술정보통신부 보도자료",
+    "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188012&sCode=user",
+    "date": "2026-11-26T00:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI Ethics"
+    ],
+    "summary_ko": [
+      "인공지능 사회정책포럼은 지난 4월 출범한 이후 논의한 결과를 국민에게 공개한다.",
+      "각계 전문가가 종합토론에 참여해 인공지능 사회정책의 대응 방향과 과제를 논의한다.",
+      "이번 발표회는 포럼의 논의 결과를 국민과 공유하고 인공지능 시대의 사회적 쟁점을 함께 살펴보는 자리다."
+    ],
+    "keywords": [
+      "인공지능",
+      "사회정책",
+      "종합토론"
+    ],
+    "concepts": [
+      {
+        "name": "인공지능 사회정책",
+        "description": "인공지능이 사회에 미치는 영향을 살피고 필요한 대응 방향을 마련하는 정책입니다."
+      },
+      {
+        "name": "사회적 쟁점",
+        "description": "기술 변화로 사회 구성원이 함께 논의하고 해결 방향을 찾아야 하는 문제입니다."
+      },
+      {
+        "name": "종합토론",
+        "description": "여러 분야의 전문가가 서로 다른 관점과 과제를 함께 논의하는 과정입니다."
+      }
+    ],
+    "whyImportant": "인공지능 발전에 따른 사회적 쟁점과 정책 대응 방향을 국민에게 공개하고 함께 논의한다는 점에서 중요합니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "KOGL_0_1_or_AI_per_item_review",
+    "rights_basis_url": "https://www.msit.go.kr/contents/cont.do?mId=161&mPid=147&sCode=user",
+    "attribution": "출처: 과학기술정보통신부, ‘인공지능 사회정책포럼 공개 발표회 개최’, 2026-11-26.",
+    "reconstruction_notice": "과학기술정보통신부 원문을 그대로 복제한 것이 아니라 교육 목적으로 한국어 요약·해설로 재구성했음을 표시한다."
+  },
+  {
+    "id": "rss-493423a4da",
+    "title": "‘인공지능의 모든 순간에 사이버보안, 대한민국 인공지능 보안 역량을 하나로’ 2026 인공지능 해킹 방어대회(ACDC) 개최",
+    "title_ko": "2026 인공지능 해킹 방어대회 개최, AI 보안 기술과 협력 논의",
+    "source": "과학기술정보통신부 보도자료",
+    "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188013&sCode=user",
+    "date": "2026-11-26T00:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI Ethics"
+    ],
+    "summary_ko": [
+      "인공지능 모델을 활용한 실전형 해킹 방어대회와 국민 참여형 대회가 열린다.",
+      "사이버보안 특화 인공지능 모델의 개발 방향을 제시하고 국내외 전문가가 정책과 기술을 교류한다.",
+      "2026년 정보보호 지원사업의 주요 성과를 발표하고 산업과 인재 협력을 확대한다."
+    ],
+    "keywords": [
+      "인공지능",
+      "사이버보안",
+      "ACDC"
+    ],
+    "concepts": [
+      {
+        "name": "인공지능 기반 해킹 방어",
+        "description": "인공지능 기술을 활용해 사이버 위협에 대응하고 시스템을 보호하는 방법입니다."
+      },
+      {
+        "name": "사이버보안 특화 인공지능",
+        "description": "사이버 위협을 찾고 대응하는 보안 업무에 맞게 개발하는 인공지능입니다."
+      },
+      {
+        "name": "정보보호 지원사업",
+        "description": "정보보호 분야의 활동과 성장을 지원하는 사업입니다."
+      }
+    ],
+    "whyImportant": "인공지능 보안 모델의 개발 방향과 전문가 교류, 산업·인재 협력을 함께 다룬다는 점에서 중요합니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "KOGL_0_1_or_AI_per_item_review",
+    "rights_basis_url": "https://www.msit.go.kr/contents/cont.do?mId=161&mPid=147&sCode=user",
+    "attribution": "출처: 과학기술정보통신부, ‘2026 인공지능 해킹 방어대회(ACDC) 개최’, 2026-11-26.",
+    "reconstruction_notice": "과학기술정보통신부 원문을 그대로 복제한 것이 아니라 교육 목적으로 한국어 요약·해설로 재구성했음을 표시한다."
+  },
+  {
+    "id": "manual-117beef82f",
+    "title": "Call for participants: workshop on embedded evaluations of GPAI models with systemic risk",
+    "title_ko": "EU AI 사무국, 범용 인공지능 위험 평가 워크숍 참가자 모집",
+    "source": "EU AI Office",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
+    "date": "2026-11-27T00:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI Ethics"
+    ],
+    "summary_ko": [
+      "EU AI 사무국은 2026년 11월 27일 범용 인공지능 모델(GPAI)의 시스템적 위험을 평가하는 온라인 워크숍에 참여할 전문가의 의견과 제안을 모집한다고 발표했다.",
+      "2027년 1월로 예정된 워크숍은 독립 외부 평가자가 모델 제공자의 내부 모델·시스템·직원·문서 같은 자원에 일정 기간 접근해 시스템적 위험을 살피는 평가 방식을 다룬다.",
+      "제안 마감일은 2026년 12월 9일이며, 공고에 제시된 질문은 의견 수렴용으로 EU AI 사무국이나 유럽연합 집행위원회의 공식 입장 또는 EU 인공지능법 적용 지침이 아니다."
+    ],
+    "keywords": [
+      "범용 인공지능 모델(GPAI)",
+      "시스템적 위험",
+      "독립 평가"
+    ],
+    "concepts": [
+      {
+        "name": "범용 인공지능 모델(GPAI)",
+        "description": "여러 목적과 작업에 활용될 수 있는 범용 기능을 가진 인공지능 모델입니다."
+      },
+      {
+        "name": "시스템적 위험",
+        "description": "범용 인공지능 모델의 영향이 넓게 퍼져 사회나 여러 분야에 중대한 영향을 줄 수 있는 위험입니다."
+      },
+      {
+        "name": "내부 자원 접근 평가",
+        "description": "자격을 갖춘 독립 외부 평가자가 모델 제공자의 내부 모델·시스템·직원·문서에 일정 기간 접근해 위험을 살피는 방식입니다."
+      }
+    ],
+    "whyImportant": "범용 인공지능 모델의 시스템적 위험을 독립적으로 평가하고 사람이 결과를 확인할 방법을 논의한다는 점에서 중요합니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "EC_reuse_CC_BY_4_0_per_item_review",
+    "rights_basis_url": "https://digital-strategy.ec.europa.eu/en/pages/legal-notice",
+    "attribution": "출처: European Union, ‘Call for participants: workshop on embedded evaluations of GPAI models with systemic risk’, 정규 원문 URL, CC BY 4.0.",
+    "reconstruction_notice": "EU 공식 자료를 바탕으로 한국어 교육 콘텐츠로 요약·재구성했습니다."
+  },
+  {
+    "id": "manual-de0631b849",
+    "title": "AI Act scientific panel holds second regular meeting",
+    "title_ko": "EU 인공지능법 과학 패널, 두 번째 정기회의에서 AI 위험 평가 논의",
+    "source": "EU AI Office",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
+    "date": "2026-11-25T00:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI Ethics"
+    ],
+    "summary_ko": [
+      "EU 인공지능법(AI Act) 과학 패널은 2026년 11월 23일 브뤼셀과 온라인에서 두 번째 정기회의를 개최했다.",
+      "회의에서는 AI 모델 평가, 사이버 위험, 유해한 조작 등 AI 시스템 위험과 관련된 초기 업무 범위를 논의했다.",
+      "이 패널은 범용 인공지능 모델(GPAI) 규칙을 포함한 EU 인공지능법 집행에 과학적 전문성을 제공하고 시스템적 위험을 알리는 역할을 한다."
+    ],
+    "keywords": [
+      "EU 인공지능법(AI Act)",
+      "과학 패널",
+      "범용 인공지능 모델(GPAI)"
+    ],
+    "concepts": [
+      {
+        "name": "EU 인공지능법(AI Act)",
+        "description": "인공지능 위험을 관리하기 위해 유럽연합이 마련한 법률입니다."
+      },
+      {
+        "name": "과학 패널",
+        "description": "EU 인공지능법 집행에 독립적인 과학 전문성을 제공하는 전문가 그룹입니다."
+      },
+      {
+        "name": "범용 인공지능 모델(GPAI)",
+        "description": "여러 목적과 작업에 활용될 수 있는 범용 기능을 가진 인공지능 모델입니다."
+      }
+    ],
+    "whyImportant": "과학 패널이 AI 모델 평가와 여러 위험의 초기 업무 범위를 논의했다는 점에서 AI 관련 규칙과 과학적 근거가 어떻게 연결되는지 살펴볼 수 있습니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "EC_reuse_CC_BY_4_0_per_item_review",
+    "rights_basis_url": "https://digital-strategy.ec.europa.eu/en/pages/legal-notice",
+    "attribution": "출처: European Commission, Shaping Europe’s digital future (원문 URL), CC BY 4.0.",
+    "reconstruction_notice": "EU 공식 자료를 바탕으로 한국어 교육 콘텐츠로 요약·재구성했습니다."
+  },
+  {
+    "id": "rss-7bfd0ebfec",
+    "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+    "title_ko": "유럽연합 집행위원회, 산업·공공 분야 AI 활용 정상회의 개최 계획 발표",
+    "source": "EU AI Office",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+    "date": "2026-11-16T12:43:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI 일반"
+    ],
+    "summary_ko": [
+      "유럽연합 집행위원회는 2026년 11월 16일 보도자료에서 Apply AI Summit을 2026년 11월 17일 브뤼셀에서 개최할 예정이라고 발표했다.",
+      "자료는 약 1,000명의 정책 담당자·스타트업·산업계 관계자·연구자가 10개 전략 분야와 공공 부문의 AI 활용을 논의하고 적용 사례를 소개할 예정이라고 밝혔다.",
+      "온라인 플랫폼은 2026년 11월 16일부터 20일까지 운영될 예정이었으며, 이 사전 보도자료만으로 실제 행사 개최 결과나 정책 성과를 확인할 수는 없다."
+    ],
+    "keywords": [
+      "Apply AI Summit",
+      "유럽연합 집행위원회",
+      "AI 활용"
+    ],
+    "concepts": [
+      {
+        "name": "Apply AI Summit",
+        "description": "유럽의 산업과 공공 부문에서 AI 활용 방안을 논의하도록 유럽연합 집행위원회가 개최를 예고한 행사입니다."
+      },
+      {
+        "name": "AI 활용",
+        "description": "AI를 산업 분야와 공공 부문의 구체적인 업무나 서비스에 적용하는 것을 뜻합니다."
+      },
+      {
+        "name": "사전 행사 발표",
+        "description": "행사가 열리기 전에 계획과 일정을 알리는 자료로, 실제 개최 결과나 성과와 구분해야 합니다."
+      }
+    ],
+    "whyImportant": "산업과 공공 부문의 AI 활용을 논의하려는 계획을 보여 주며, AI 도입 계획과 실제 결과를 구분해 읽는 데 도움이 됩니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "EC_reuse_CC_BY_4_0_per_item_review",
+    "rights_basis_url": "https://digital-strategy.ec.europa.eu/en/pages/legal-notice",
+    "attribution": "출처: European Commission, Shaping Europe’s digital future (원문 URL), CC BY 4.0.",
+    "reconstruction_notice": "EU 공식 자료를 바탕으로 한국어 교육 콘텐츠로 요약·재구성했습니다."
+  },
+  {
+    "id": "rss-939d97a000",
+    "title": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom",
+    "title_ko": "통신 분야 대규모 언어 모델의 보안·개인정보 보호·윤리 연구",
+    "source": "arXiv AI Research",
+    "url": "https://arxiv.org/abs/2611.34868v1",
+    "date": "2026-11-25T18:33:07+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI Ethics"
+    ],
+    "summary_ko": [
+      "Joy Bose와 Srinivas Adyapak은 2026년 11월 25일 통신 분야 대규모 언어 모델(LLM)의 보안·개인정보 보호·윤리를 다룬 프리프린트를 arXiv에 등록했으며, 동료평가 여부는 이 자료에서 확인되지 않는다.",
+      "저자들은 LLM이 고객 서비스·네트워크 분석·운영 지원 같은 통신 분야 업무에 활용될 때 민감하고 장기간 축적되는 통신 데이터 때문에 개인정보 보호·보안·윤리 문제가 생길 수 있다고 설명했다.",
+      "저자들은 통신 활용 사례와 세 위험 영역을 연결한 분류 체계를 제안하고 장기간 데이터 보호·국경 간 규정 준수·확장 가능한 안전장치를 공개 연구 과제로 제시했다."
+    ],
+    "keywords": [
+      "대규모 언어 모델(LLM)",
+      "통신 데이터",
+      "개인정보 보호"
+    ],
+    "concepts": [
+      {
+        "name": "대규모 언어 모델(LLM)",
+        "description": "대량의 데이터를 학습해 언어를 처리하고 텍스트를 생성하거나 다양한 언어 관련 작업을 수행하는 인공지능 모델입니다."
+      },
+      {
+        "name": "통신 분야 활용",
+        "description": "대규모 언어 모델을 고객 서비스, 네트워크 분석, 운영 지원 같은 통신 업무에 사용하는 것을 뜻합니다."
+      },
+      {
+        "name": "통신 데이터 개인정보 보호",
+        "description": "민감하고 장기간 축적될 수 있는 통신 데이터를 허가되지 않은 노출과 이용으로부터 보호하는 일입니다."
+      }
+    ],
+    "whyImportant": "저자들이 통신 분야 LLM 활용에서 추가 연구가 필요하다고 본 위험과 안전장치를 정리해, 연구자의 주장과 일반적으로 확인된 사실을 구분하며 살펴볼 수 있습니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "metadata_CC0_fulltext_per_item_license",
+    "rights_basis_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Joy Bose, Srinivas Adyapak, ‘A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom’, arXiv:2611.34868v1, CC BY 4.0 (원문 URL).",
+    "reconstruction_notice": "저자가 공개한 초록을 바탕으로 한국어 교육 콘텐츠로 요약·재구성했습니다."
+  },
+  {
+    "id": "rss-f69e14803e",
+    "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
+    "title_ko": "해석 가능성과 정확도를 고려한 하이브리드 의사결정나무 연구",
+    "source": "arXiv AI Research",
+    "url": "https://arxiv.org/abs/2611.34887v1",
+    "date": "2026-11-25T18:45:35+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI 일반"
+    ],
+    "summary_ko": [
+      "연구진은 특징 기반 분할과 사례 기반 분할을 결합한 하이브리드 의사결정나무 구조를 제안했다.",
+      "이 방법은 필요한 분할 지점에서 정보량이 높은 특징의 일부를 선택하여 사례 기반 분할의 구체성과 특징 기반 분할의 단순성 사이에서 균형을 이루도록 설계됐다.",
+      "저자들은 표 형식 데이터셋을 활용한 실험에서 기존 의사결정나무보다 높은 성능과 앙상블 모델에 가까운 정확도를 보고했으며, 이 자료는 동료평가 여부가 확인되지 않은 프리프린트이다."
+    ],
+    "keywords": [
+      "하이브리드 의사결정나무",
+      "선택적 사례 기반 분할",
+      "표 형식 데이터셋"
+    ],
+    "concepts": [
+      {
+        "name": "하이브리드 의사결정나무",
+        "description": "특징 기반 분할과 사례 기반 분할을 결합하여 데이터를 분류하거나 예측하는 의사결정나무 모델이다."
+      },
+      {
+        "name": "선택적 사례 기반 분할",
+        "description": "분할 지점에서 필요한 특징의 일부를 선택하고 이를 활용하여 데이터를 나누는 조건을 정하는 방식이다."
+      },
+      {
+        "name": "표 형식 데이터셋",
+        "description": "행과 열로 구성된 데이터로, 인공지능 모델의 학습과 성능 평가에 활용할 수 있다."
+      }
+    ],
+    "whyImportant": "의사결정나무의 해석 가능성과 예측 정확도를 함께 고려하는 모델 설계 방법을 학습할 수 있으며, 인공지능 모델의 성능과 설명 가능성 사이의 관계를 탐구하는 데 활용할 수 있다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "CC_BY_4_0",
+    "rights_basis_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "출처: Landi, Cristiano, Cascione, Alessio, Guidotti, Riccardo, \"Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits\", arXiv 2611.34887v1, CC BY 4.0, https://arxiv.org/abs/2611.34887v1",
+    "reconstruction_notice": "공식 자료를 바탕으로 한국어 교육 콘텐츠로 재구성했으며 변경 사실을 표시합니다. 이미지·첨부파일·제3자 저작물은 사용하지 않습니다."
+  },
+  {
+    "id": "rss-386bb0768a",
+    "title": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+    "title_ko": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+    "source": "과학기술정보통신부 보도자료",
+    "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188020&sCode=user",
+    "date": "2026-11-27T00:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI 일반"
+    ],
+    "summary_ko": [
+      "오는 11월 30일부터 12월 4일까지 '전환·성장'과 '혁신·신뢰'를 주제로 소프트웨어 주간 행사가 열려 약 2만 5천 명이 참석할 예정이다.",
+      "소프트웨어 산업인의 날과 인공지능 × 소프트웨이브, 공개 소프트웨어 축제 등 13개 행사가 진행되며, 소프트웨어 산업의 미래와 인공지능 기술의 중요성을 조명한다.",
+      "이번 행사는 인공지능 경쟁력 기반 조성과 소프트웨어 산업의 전환 및 성장을 도모하는 자리로, 교육과 홍보의 장이 될 것으로 기대된다."
+    ],
+    "keywords": [
+      "인공지능",
+      "소프트웨어 주간",
+      "소프트웨이브"
+    ],
+    "concepts": [
+      {
+        "name": "인공지능",
+        "description": "인간처럼 학습하고 판단하여 문제를 해결하는 컴퓨터 기술"
+      },
+      {
+        "name": "소프트웨어",
+        "description": "컴퓨터를 작동시켜 다양한 일을 할 수 있게 하는 프로그램"
+      },
+      {
+        "name": "산업 전망",
+        "description": "미래에 어떤 일이 일어날지 예측하여 준비하는 과정"
+      }
+    ],
+    "whyImportant": "이번 행사는 인공지능과 소프트웨어 기술의 발전 방향을 살펴보고, 미래 산업 경쟁력을 높이는 중요한 기회가 된다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "KOGL_TYPE_1_AI_ALLOWED",
+    "rights_basis_url": "https://www.kogl.or.kr/info/license.do",
+    "attribution": "출처: 과학기술정보통신부, 2026, 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최, https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188020&sCode=user, 공공누리 제1유형",
+    "reconstruction_notice": "공식 자료를 바탕으로 한국어 교육 콘텐츠로 재구성했으며 변경 사실을 표시합니다. 이미지·첨부파일·제3자 저작물은 사용하지 않습니다."
+  }
+]

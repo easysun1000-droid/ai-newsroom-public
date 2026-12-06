@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ai-newsroom-public-mode" content="strict">
+  <meta name="description" content="최신 AI 뉴스를 학습 대상별 교육 콘텐츠로 연결하는 AI 뉴스룸">
+  <title>AI NEWSROOM | AI 뉴스를 배움으로</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#newsSection">뉴스 목록으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="./" aria-label="AI NEWSROOM 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" role="img">
+            <path d="M7 8.5h18M7 14h18M7 19.5h11M7 25h8" />
+            <circle cx="23" cy="22" r="4" />
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>AI NEWSROOM</strong>
+          <small>AI 뉴스와 교육 콘텐츠를 연결합니다</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="주요 메뉴">
+        <a href="#newsSection">뉴스 탐색</a>
+        <a class="nav-button header-favorites-link" href="#favoritesFilter">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.6-5.5 3.6z" /></svg>
+          <span>즐겨찾기</span>
+          <span id="favoriteCount" class="nav-count" aria-label="즐겨찾기 수">0</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="header-utility">
+      <div class="container utility-inner" aria-label="접근성 설정">
+        <div class="font-controls">
+          <span class="utility-label">글자 크기</span>
+          <button data-font="100" class="utility-button" type="button">기본 크기</button>
+          <button data-font="125" class="utility-button" type="button">크게</button>
+          <button data-font="150" class="utility-button" type="button">매우 크게</button>
+        </div>
+        <button id="contrastToggle" class="utility-button" type="button" aria-pressed="false">고대비</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AI NEWS · EDUCATION</p>
+          <h1 id="heroTitle">AI의 변화를 읽고,<br>배움으로 연결하다.</h1>
+          <p class="hero-description">최신 AI 뉴스부터 학습 대상별 맞춤형 교육 콘텐츠까지</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container content-layout">
+      <aside id="filterSidebar" class="filter-sidebar" aria-labelledby="filterTitle">
+        <button id="filterToggle" class="filter-toggle" type="button" aria-expanded="true" aria-controls="filterPanelContent">
+          <span>뉴스 필터</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+        </button>
+
+        <div id="filterPanelContent" class="filter-sidebar-content">
+          <div class="sidebar-heading">
+            <p class="section-kicker">CURATION</p>
+            <h2 id="filterTitle">뉴스 필터</h2>
+          </div>
+
+          <section class="sidebar-group audience-section" aria-labelledby="audienceTitle">
+            <h3 id="audienceTitle">학습 대상</h3>
+            <div class="level-selector" role="group" aria-label="학습 대상 선택">
+          <button data-level="all" class="level-btn active" type="button" aria-pressed="true">
+            <span class="level-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg></span>
+            <span>전체 뉴스</span>
+          </button>
+          <button data-level="elementary" class="level-btn" type="button" aria-pressed="false">
+            <span class="level-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M9 14c1.8 1.6 4.2 1.6 6 0"/></svg></span>
+            <span>초등학생</span>
+          </button>
+          <button data-level="middle" class="level-btn" type="button" aria-pressed="false">
+            <span class="level-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5c3-.7 5.7-.2 8 1.5v12c-2.3-1.7-5-2.2-8-1.5zM20 5.5c-3-.7-5.7-.2-8 1.5v12c2.3-1.7 5-2.2 8-1.5z"/></svg></span>
+            <span>중학생</span>
+          </button>
+          <button data-level="high" class="level-btn" type="button" aria-pressed="false">
+            <span class="level-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5zM6.5 11.5V16c3 2.5 8 2.5 11 0v-4.5M21 9v6"/></svg></span>
+            <span>고등학생</span>
+          </button>
+          <button data-level="adult" class="level-btn" type="button" aria-pressed="false">
+            <span class="level-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5h6v2M3.5 12h17M10 12v2h4v-2"/></svg></span>
+            <span>성인</span>
+          </button>
+          <button data-level="senior" class="level-btn" type="button" aria-pressed="false">
+            <span class="level-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20S4.5 15.8 4.5 9.8A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.8 12 20 12 20z"/></svg></span>
+            <span>시니어</span>
+          </button>
+          <button data-level="special" class="level-btn" type="button" aria-pressed="false">
+            <span class="level-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M5 9h14M12 7v13M8 20l4-6 4 6"/></svg></span>
+            <span>특수교육</span>
+          </button>
+            </div>
+          </section>
+
+          <section class="sidebar-group" aria-labelledby="dateFilterLabel">
+            <label id="dateFilterLabel" for="dateRangeSelect">기간 선택</label>
+            <select id="dateRangeSelect" class="sidebar-select" aria-labelledby="dateFilterLabel">
+              <option value="all">전체 기간</option>
+              <option value="today">오늘</option>
+              <option value="7d">최근 7일</option>
+              <option value="30d">최근 30일</option>
+            </select>
+          </section>
+
+          <section class="sidebar-group" aria-labelledby="categoryFilterLabel">
+            <label id="categoryFilterLabel" for="categorySelect">카테고리</label>
+            <select id="categorySelect" class="sidebar-select" aria-labelledby="categoryFilterLabel">
+              <option value="all">전체 카테고리</option>
+            </select>
+          </section>
+
+          <section class="sidebar-group sidebar-utilities" aria-labelledby="otherFilterLabel">
+            <h3 id="otherFilterLabel">기타 기능</h3>
+            <button id="favoritesFilter" class="sidebar-action favorite-filter" type="button" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.6-5.5 3.6z" /></svg>
+              <span>즐겨찾기만 보기</span>
+            </button>
+            <button id="resetFilters" class="filter-reset" type="button" disabled>전체 필터 초기화</button>
+            <p id="sidebarSelectionSummary" class="sidebar-selection-summary" aria-live="polite">전체 뉴스 · 전체 기간 · 전체 카테고리</p>
+          </section>
+        </div>
+      </aside>
+
+      <section class="news-area news-section" id="newsSection" aria-labelledby="newsTitle">
+        <div class="hero-search news-search">
+          <label for="searchInput">AI 뉴스 검색</label>
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4 4" /></svg>
+            <input id="searchInput" type="search" placeholder="기술, 기업, 키워드로 검색하세요" autocomplete="off">
+          </div>
+          <p>제목, 출처, 요약, 키워드를 한 번에 검색할 수 있습니다.</p>
+        </div>
+
+        <div class="news-section-heading">
+          <div>
+            <p class="section-kicker">LATEST STORIES</p>
+            <h2 id="newsTitle">주요 AI 뉴스</h2>
+          </div>
+          <p>검수된 한국어 요약과 교육 콘텐츠를 확인하세요.</p>
+        </div>
+
+        <div class="news-status-row">
+          <p id="resultCount" class="result-count" aria-live="polite">뉴스를 불러오는 중입니다.</p>
+          <div id="activeFilters" class="active-filters" aria-live="polite"></div>
+        </div>
+
+        <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+        <nav id="loadMoreWrap" class="pagination" aria-label="뉴스 페이지" hidden></nav>
+        <p class="sample-note">실제 뉴스와 예시 뉴스는 카드 상태 표시로 구분됩니다.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>AI NEWSROOM</strong>
+        <span>AI의 변화를 이해하고 수업의 질문으로 연결합니다.</span>
+      </div>
+      <p>본 뉴스룸은 학교·복지관 수업에서 AI 기술과 디지털 리터러시를 학습하기 위한 교육 자료입니다. 뉴스의 권리는 각 권리자에게 있으며, 기사 원문은 제공된 링크에서 확인할 수 있습니다.</p>
+    </div>
+  </footer>
+
+  <dialog id="newsDetailDialog" class="news-detail-dialog" aria-labelledby="detailTitle">
+    <div class="detail-shell">
+      <button id="detailClose" class="dialog-close" type="button" aria-label="뉴스 상세 닫기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <div id="detailContent" class="detail-content"></div>
+    </div>
+  </dialog>
+
+  <div id="ttsStatus" class="tts-status" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
