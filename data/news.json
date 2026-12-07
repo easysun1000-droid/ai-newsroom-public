@@ -448,5 +448,50 @@
     "rights_basis_url": "https://www.kogl.or.kr/info/license.do",
     "attribution": "출처: 과학기술정보통신부, 2026, 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최, https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188020&sCode=user, 공공누리 제1유형",
     "reconstruction_notice": "공식 자료를 바탕으로 한국어 교육 콘텐츠로 재구성했으며 변경 사실을 표시합니다. 이미지·첨부파일·제3자 저작물은 사용하지 않습니다."
+  },
+  {
+    "id": "rss-14fe26791c",
+    "title": "[보도참고] 초대형 사업 인공지능 데이터센터, 동해에서 떠오르다",
+    "title_ko": "동해에 1.2GW급 초대형 AI 데이터센터 착공",
+    "source": "과학기술정보통신부 보도자료",
+    "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188023&sCode=user",
+    "date": "2026-11-27T00:00:00+00:00",
+    "is_real": true,
+    "is_sample": false,
+    "access_type": "free",
+    "categories": [
+      "AI 일반"
+    ],
+    "summary_ko": [
+      "GS가 동해에 1.2GW 규모의 초대형 인공지능 데이터센터 착공식을 개최했습니다.",
+      "과학기술정보통신부는 인공지능 데이터센터 생태계 활성화를 위해 정책적 지원을 본격화하고 있습니다.",
+      "GS는 지역 상생 계획을 발표하며 데이터센터 구축과 지역 발전을 연계했습니다."
+    ],
+    "keywords": [
+      "인공지능 데이터센터",
+      "GS",
+      "동해"
+    ],
+    "concepts": [
+      {
+        "name": "인공지능 데이터센터",
+        "description": "인공지능 학습과 처리를 위해 고성능 컴퓨터와 저장 장비가 모여 있는 시설입니다."
+      },
+      {
+        "name": "재생에너지",
+        "description": "태양광이나 바람 등 자연의 힘을 이용해 만드는 친환경 에너지입니다."
+      },
+      {
+        "name": "지역 상생",
+        "description": "기업이 지역 주민과 함께 이익을 나누며 함께 성장하는 것을 의미합니다."
+      }
+    ],
+    "whyImportant": "이 뉴스는 동해에 대규모 인공지능 데이터센터가 들어서면서 지역 경제와 기술 발전에 기여하고, 정부가 관련 정책을 지원한다는 점에서 중요합니다.",
+    "summary_status": "reviewed",
+    "summary_locked": true,
+    "license": "KOGL_TYPE_1_AI_ALLOWED",
+    "rights_basis_url": "https://www.kogl.or.kr/info/license.do",
+    "attribution": "출처: 과학기술정보통신부, 2026, [보도참고] 초대형 사업 인공지능 데이터센터, 동해에서 떠오르다, https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188023&sCode=user, 공공누리 제1유형",
+    "reconstruction_notice": "공식 자료를 바탕으로 한국어 교육 콘텐츠로 재구성했으며 변경 사실을 표시합니다. 이미지·첨부파일·제3자 저작물은 사용하지 않습니다."
   }
 ]
